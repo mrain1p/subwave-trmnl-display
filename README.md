@@ -4,6 +4,8 @@
 
 # SUB/WAVE Radio for TRMNL
 
+[![Buy me a coffee on Ko-fi](https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/mrain1p)
+
 > **A community plugin.** Built and maintained independently by a SUB/WAVE
 > operator. Not affiliated with, endorsed by, or supported by
 > [SUB/WAVE](https://www.getsubwave.com/) or [TRMNL](https://trmnl.com) — please
@@ -285,3 +287,8 @@ SUB/WAVE is a project of [getsubwave.com](https://www.getsubwave.com/) and TRMNL
 is a product of [trmnl.com](https://trmnl.com). This plugin is an independent
 community contribution to both, and neither project is responsible for it.
 "SUB/WAVE" and "TRMNL" are used here only to say what the plugin works with.
+
+## Support
+
+SUB/WAVE Radio for TRMNL is free. If it's useful to you, you can
+[buy me a coffee on Ko-fi](https://ko-fi.com/mrain1p) ☕
