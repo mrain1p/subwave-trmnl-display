@@ -17,7 +17,7 @@ import argparse, pathlib, re, sys, tempfile, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
-URL = "https://raw.githubusercontent.com/usetrmnl/trmnl-framework/main/public/css/{ver}/plugins.css"
+URL = "https://trmnl.com/css/{ver}/plugins.css"
 
 # Defined by this plugin (shared.liquid) or supplied by the platform rather than plugins.css.
 OWN = {"sw-contrast", "title_bar", "instance", "image-dither"}
@@ -41,7 +41,9 @@ def stylesheet(version, override=None, refresh=False):
     if refresh or not cache.exists():
         url = URL.format(ver=version)
         print(f"fetching {url}")
-        with urllib.request.urlopen(url, timeout=60) as r:
+        # trmnl.com answers 403 to Python's default User-Agent, so the tool names itself.
+        req = urllib.request.Request(url, headers={"User-Agent": "classcheck/1.0"})
+        with urllib.request.urlopen(req, timeout=60) as r:
             cache.write_bytes(r.read())
     return cache.read_text(encoding="utf-8", errors="replace")
 

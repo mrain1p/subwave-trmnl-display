@@ -163,7 +163,7 @@ has not always matched the declared `framework_version`. When a class's existenc
 or behaviour matters, **read the shipped stylesheet**, not the docs:
 
 ```
-https://raw.githubusercontent.com/usetrmnl/trmnl-framework/main/public/css/3.3.0/plugins.css
+https://trmnl.com/css/3.3.0/plugins.css
 ```
 
 Every selector is scoped `.trmnl .foo` — searching for `.pr--2` finds nothing;
