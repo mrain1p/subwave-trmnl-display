@@ -86,13 +86,10 @@ custom_fields:
   default: md
   group: Display Options
 - keyname: title_bar
-  field_type: select
+  field_type: boolean
   name: TRMNL Title Bar
   description: Adds the standard TRMNL bar naming the plugin and this instance. The full-screen layout already carries your station wordmark, so this mostly earns its place in mashups, where it tells plugins apart.
-  options:
-  - Hidden: 'no'
-  - Shown: 'yes'
-  default: 'no'
+  default: false
   group: Display Options
 - keyname: guide_rows
   field_type: number

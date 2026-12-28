@@ -93,6 +93,9 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - On the NEXT line the host's name sits at the right edge of the row and the
   show title takes the free width, which is what keeps the title from being
   clamped a character short.
+- **TRMNL Title Bar is a switch** rather than a Hidden / Shown menu, which is
+  what TRMNL's linter now asks of a two-way choice. It is still off by default,
+  and an install that had already chosen Shown keeps its bar.
 
 ## [1.1.0] — 2026-08-29
 

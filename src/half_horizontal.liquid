@@ -133,7 +133,7 @@
 {% capture cur_end_f %}{% assign x = ce | modulo: 12 %}{% if x == 0 %}12{% else %}{{ x }}{% endif %}{% if ce >= 12 %}PM{% else %}AM{% endif %}{% endcapture %}
 {% capture next_start_f %}{% assign x = next_start | modulo: 12 %}{% if x == 0 %}12{% else %}{{ x }}{% endif %}{% if next_start >= 12 %}PM{% else %}AM{% endif %}{% endcapture %}
 
-{% if title_bar == 'yes' %}
+{% if title_bar == true or title_bar == 'true' or title_bar == 'yes' %}
   <div class="title_bar">
     <span class="title">{{ st_name }}</span>
     <span class="instance">{{ trmnl.plugin_settings.instance_name }}</span>
